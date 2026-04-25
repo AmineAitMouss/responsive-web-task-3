@@ -1,0 +1,225 @@
+/* ==========================================
+   CUSTOM THEME: NEO-BRUTALIST PINK
+   ========================================== */
+
+/* 1. Global Background - Vibrant Pink Gradient */
+body, 
+header.masthead, 
+.page-section, 
+.page-section.bg-light {
+    background-image: linear-gradient(
+        to bottom right, 
+        #ff69b4 0%,   /* Hot Pink */
+        #e6007e 100%  /* Deep Magenta */
+    ) !important;
+    background-color: #e6007e !important;
+    background-attachment: fixed !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/* 2. Navigation Bar */
+#mainNav {
+    background-color: #0a0a0a !important; 
+    border-bottom: 4px solid #000000;
+}
+#mainNav .navbar-brand {
+    color: #ffb3c6 !important; /* Soft Pink */
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+#mainNav .nav-link {
+    color: #ffffff !important;
+    font-weight: 700;
+}
+#mainNav .nav-link:hover {
+    color: #fff033 !important; /* Yellow */
+}
+
+/* 3. The Hero Section (Soft Pink Monitor Screen) */
+header.masthead {
+    padding-top: 12rem;
+    padding-bottom: 8rem;
+    text-align: center;
+}
+
+header.masthead .container {
+    background-color: #ffb3c6 !important; /* Soft pastel pink to contrast the bright background */
+    padding: 4rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3), 0 25px 50px rgba(0, 0, 0, 0.6) !important; 
+    border: 8px solid #0a0a0a !important; /* Dark "bezel" */
+}
+
+/* Brutalist Profile Image */
+.profile-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%; /* Keeps it a circle */
+    border: 8px solid #0a0a0a !important; /* Thick black border */
+    box-shadow: 8px 8px 0px #0a0a0a !important; /* Heavy brutalist shadow */
+    margin-bottom: 2rem;
+    background-color: #ffffff;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile-img:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 12px 12px 0px #0a0a0a !important;
+}
+
+header.masthead .masthead-heading {
+    color: #0011ff !important; /* Electric Blue Text */
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 5rem !important; 
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+header.masthead .masthead-subheading {
+    color: #0011ff !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem !important;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* 4. The Yellow Call-to-Action Buttons */
+.btn-primary {
+    background-color: #fff033 !important; /* Bright Yellow */
+    color: #000000 !important;
+    border: 3px solid #000000 !important; 
+    border-radius: 8px !important;
+    font-weight: 900 !important;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem !important;
+    box-shadow: 4px 4px 0px #000000 !important; 
+    transition: all 0.2s ease !important;
+}
+
+.btn-primary:hover {
+    background-color: #ffe600 !important;
+    transform: translate(-2px, -2px) !important;
+    box-shadow: 6px 6px 0px #000000 !important;
+}
+
+/* 5. Typography & Section Headings */
+.section-heading {
+    color: #0a0a0a !important; 
+    font-weight: 900 !important;
+    letter-spacing: 2px;
+    background-color: rgba(255, 255, 255, 0.95) !important; /* Solid white box behind titles */
+    display: inline-block;
+    padding: 10px 20px;
+    border: 4px solid #0a0a0a;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0px #0a0a0a;
+}
+
+h3.section-subheading.text-muted {
+    color: #ffffff !important;
+    font-weight: 900 !important;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8) !important; /* Dark shadow for readability */
+    margin-top: 1rem;
+}
+
+/* 6. Content Boxes (Dark translucent backgrounds for readability) */
+.timeline-panel, .team-member {
+    background-color: rgba(10, 10, 10, 0.9) !important;
+    padding: 20px;
+    border-radius: 12px;
+    border: 4px solid #0a0a0a;
+    box-shadow: 6px 6px 0px #0a0a0a;
+}
+.timeline-panel h4, .team-member h4 { 
+    color: #fff033 !important; 
+    font-weight: 900; 
+}
+.timeline-body p.text-muted, .team-member p.text-muted { 
+    color: #ffffff !important; 
+    font-weight: 500;
+}
+
+/* 7. Brutalist Portfolio Cards */
+.portfolio-item {
+    border: 6px solid #0a0a0a;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ffb3c6 !important; 
+    box-shadow: 8px 8px 0px #0a0a0a;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 2rem;
+}
+.portfolio-item:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 12px 12px 0px #0a0a0a;
+}
+.portfolio-caption {
+    background-color: #ffb3c6 !important;
+    border-top: 6px solid #0a0a0a;
+    padding: 1.5rem !important;
+}
+.portfolio-caption-heading {
+    font-weight: 900 !important;
+    text-transform: uppercase;
+    color: #0011ff !important;
+}
+.portfolio-caption-subheading {
+    color: #0a0a0a !important;
+    font-weight: bold;
+}
+
+/* 8. Brutalist Contact Form */
+.form-control {
+    border: 4px solid #0a0a0a !important;
+    border-radius: 0 !important; /* Sharp corners */
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    color: #0a0a0a !important;
+    font-weight: bold;
+    box-shadow: 5px 5px 0px #0a0a0a;
+    margin-bottom: 1rem;
+}
+.form-control:focus {
+    border-color: #0011ff !important;
+    box-shadow: 5px 5px 0px #0011ff !important;
+}
+
+/* 9. Footer */
+footer.footer {
+    background-color: #0a0a0a !important;
+    color: #ffffff !important;
+    border-top: 6px solid #ffb3c6;
+    background-image: none !important; /* Ensure footer stays black */
+}
+footer .btn-social {
+    background-color: #ffb3c6 !important;
+    color: #0011ff !important;
+    border: 3px solid #0011ff !important;
+    box-shadow: 3px 3px 0px #0011ff;
+    transition: all 0.2s ease;
+}
+footer .btn-social:hover {
+    background-color: #fff033 !important;
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0px #0011ff;
+}
+
+/* 10. Modals (Pop-ups) */
+.portfolio-modal .modal-content {
+    background-color: #ffb3c6 !important;
+    border: 8px solid #0a0a0a;
+    border-radius: 12px;
+}
+.portfolio-modal h2 {
+    color: #0011ff !important;
+    font-weight: 900;
+}
+.portfolio-modal .item-intro {
+    color: #0a0a0a !important;
+    font-weight: bold;
+}
